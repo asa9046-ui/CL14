@@ -1,0 +1,21 @@
+.butterfly{
+    position:absolute;
+    width:80px;
+    transition:0.5s;
+    z-index:3;
+}
+
+.foo{
+    position:absolute;
+    width:25px;
+    transition:0.5s;
+    z-index:1;
+}
+
+#front{
+    position:absolute;
+    left:0;
+    top:0;
+    z-index:2;
+    pointer-events:none;
+}
